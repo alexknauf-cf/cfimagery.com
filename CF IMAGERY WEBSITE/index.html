@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CF Imagery | Elevate Your Perspective</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #1e3a8a; background-color: white; }
+    section { padding: 80px 20px; text-align: center; }
+    h1, h2 { color: #1e3a8a; }
+    .hero { background-color: #1e3a8a; color: white; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+    .hero img { width: 180px; margin-bottom: 20px; }
+    .button { background: white; color: #1e3a8a; padding: 15px 30px; border-radius: 10px; font-weight: bold; text-decoration: none; }
+    .services, .portfolio, .booking { background: #f3f4f6; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1000px; margin: auto; }
+    .card { background: white; border-radius: 10px; padding: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    .portfolio img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+    form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+    input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 8px; font-size: 1em; }
+    button { background: #1e3a8a; color: white; padding: 10px; border: none; border-radius: 8px; cursor: pointer; }
+    footer { background: #111827; color: #9ca3af; padding: 20px; font-size: 0.9em; }
+    a { color: #1e3a8a; }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <img src="IMG_7632.jpeg" alt="CF Imagery Logo">
+    <h1>CF Imagery</h1>
+    <p>Elevate Your Perspective</p>
+    <a href="#booking" class="button">Book a Flight</a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Real Estate Photography</h3>
+        <p>Showcase properties with cinematic aerial views that attract buyers and elevate your listings.</p>
+      </div>
+      <div class="card">
+        <h3>Construction Progression</h3>
+        <p>Track site development from start to finish with consistent, high-quality aerial documentation.</p>
+      </div>
+      <div class="card">
+        <h3>Social Media Content</h3>
+        <p>Boost your online presence with dynamic drone visuals that capture attention and engagement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="grid">
+      <img src="https://source.unsplash.com/600x400/?drone,city" alt="Portfolio 1">
+      <img src="https://source.unsplash.com/600x400/?drone,construction" alt="Portfolio 2">
+      <img src="https://source.unsplash.com/600x400/?drone,landscape" alt="Portfolio 3">
+      <img src="https://source.unsplash.com/600x400/?drone,realestate" alt="Portfolio 4">
+      <img src="https://source.unsplash.com/600x400/?drone,bridge" alt="Portfolio 5">
+      <img src="https://source.unsplash.com/600x400/?drone,aerial" alt="Portfolio 6">
+    </div>
+  </section>
+
+  <section class="booking" id="booking">
+    <h2>Book a Flight</h2>
+    <form action="https://formspree.io/f/maykzlyy" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Project details or questions" required></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <section style="background:#1e3a8a; color:white;">
+    <h2>Get in Touch</h2>
+    <p>Have a project in mind? Let's take it to new heights.</p>
+    <p>Email: <a href="mailto:alexknauf@cfimagery.com" style="color:white;">alexknauf@cfimagery.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/official_cf_imagery" style="color:white;">@official_cf_imagery</a></p>
+  </section>
+
+  <footer>© 2025 CF Imagery. All rights reserved.</footer>
+
+</body>
+</html>
